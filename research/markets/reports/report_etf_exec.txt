@@ -1,13 +1,13 @@
-Panel etf: 2,957,169 baris · 3695 ticker
-  ... 1000/3695 ticker
-  ... 2000/3695 ticker
-  ... 3000/3695 ticker
-=== VERIFIKASI EKSEKUSI ETF · 3695 ticker · 2,957,169 baris · biaya 0.3% · return dipotong +/-100%
+Panel etf: 2,964,584 baris · 3702 ticker
+  ... 1000/3702 ticker
+  ... 2000/3702 ticker
+  ... 3000/3702 ticker
+=== VERIFIKASI EKSEKUSI ETF · 3702 ticker · 2,964,584 baris · biaya 0.3% · return dipotong +/-100%
 Pertanyaan: apakah alpha study BERTAHAN saat likuiditas, slippage, dan masuk-di-open diperhitungkan?
 aturan                         n    v20 median  >=5jt   net close  net open   open +slip 0,5%
-pullback di uptrend      158,941        65.6jt   100%       +0.43     +0.39             -0.11
-di atas SMA200           248,223        67.2jt   100%       +0.56     +0.50             +0.00
-dekat puncak 52m         182,866        64.5jt   100%       +0.41     +0.37             -0.13
+pullback di uptrend      159,301        65.6jt   100%       +0.39     +0.35             -0.15
+di atas SMA200           248,701        67.2jt   100%       +0.52     +0.47             -0.03
+dekat puncak 52m         183,216        64.4jt   100%       +0.39     +0.35             -0.15
 
 Bacaan: 'net close' = seperti study (masuk di close hari sinyal). 'net open' = masuk di open besok (yang benar-benar bisa dibeli). Kalau 'net open' di slippage 0,5% sudah <= 0, aturan itu belum layak dipasang ke menu tanpa eksekusi yang jauh lebih baik.
 

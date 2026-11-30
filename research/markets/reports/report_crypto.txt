@@ -1,24 +1,24 @@
-Panel crypto: 120,332 saham-hari · 90 ticker
+Panel crypto: 119,351 saham-hari · 89 ticker
 
-=== CRYPTO · 90 ticker · 120,332 baris · 2021-11-23 -> 2026-11-23 · biaya 0.5% · return dipotong di +/-100% · min nilai 1,000,000 USD/hari · pembanding rata-rata lintas-aset pada tanggal yang sama
+=== CRYPTO · 89 ticker · 119,351 baris · 2021-11-30 -> 2026-11-30 · biaya 0.5% · return dipotong di +/-100% · min nilai 1,000,000 USD/hari · pembanding rata-rata lintas-aset pada tanggal yang sama
 aturan                                 n       a5     t5      a20    m20    t20    net20         paruh20  putusan
-mom5d>=10% + tembus high20         2,584    +1.09   +4.2    +4.27  +5.97   +8.4    +5.07     +0.46/+8.09  SEPAKAT
-tembus high50                      2,666    +1.02   +3.8    +4.04  +5.55   +5.9    +5.53     -0.41/+8.50  SEPAKAT
-tren naik + tembus high20          2,817    +0.91   +3.3    +3.89  +5.53   +7.2    +4.66     -0.37/+8.14  SEPAKAT
-tembus high20                      4,449    +0.85   +2.3    +2.94  +4.37   +5.5    +4.18     -0.04/+5.91  SEPAKAT
-puncak 52m baru                    1,854    +1.18   +3.2    +2.75  +4.76   +5.1    +4.36     -0.94/+6.42  SEPAKAT
-mom5d>=10%                         9,352    +0.89   +5.8    +1.66  +2.06   +4.8    +1.26     +0.16/+3.16  SEPAKAT
-mom1d>=5%                          7,411    +0.36   +2.1    +1.04  +1.91   +2.4    +1.08     +0.56/+1.53  SEPAKAT
-mom1d>=3%                         13,949    +0.32   +1.7    +0.82  +1.33   +3.3    +0.46     +0.02/+1.62  SEPAKAT
-volume 2x MA20                     4,224    +0.37   +1.5    +0.68  +2.67   +1.5    +4.08     +0.25/+1.11  TIPIS
-tren naik (SMA20>50)              22,210    +0.43   +4.7    +0.37  +0.83   +3.5    +1.77     -0.87/+1.60  SEPAKAT
-dekat puncak 52m                   9,705    +0.21   +7.1    +0.29  +1.54   +3.6    +1.81     -0.76/+1.35  SEPAKAT
-RSI pulih >30                      1,124    -0.17   -0.7    +0.28  +1.76   +0.4    +0.34     -0.85/+1.40  TIPIS
-di atas SMA20                     38,918    +0.15   +4.9    +0.27  +0.53   +1.5    +1.13     -0.38/+0.92  TIPIS
-di atas SMA50                     37,604    +0.16   +4.2    +0.27  +0.59   +3.5    +1.07     +0.07/+0.47  SEPAKAT
-pullback di uptrend               12,003    -0.18   -2.0    -0.00  +1.48   -0.0    -0.03     +0.49/-0.50  RAPUH
-di atas SMA200                    34,200    -0.02   -1.0    -0.06  +0.32   -0.8    +0.62     +0.25/-0.37  RAPUH
-golden cross 50/200                  255    +0.20   +0.3    -0.16  +3.36   -0.2    +3.97     +1.47/-1.78  RAPUH
-RSI<30 (jenuh jual)                3,634    -0.42   -2.1    -0.66  +0.92   -1.8    +1.95     -3.18/+1.86  RAPUH
-turun 5d>=10% di atas SMA200       2,359    -0.34   -1.4    -0.73  +0.66   -1.2    -2.58     +0.80/-2.26  RAPUH
-dasar 52m baru (kontrol)           2,253    -0.67   -2.9    -1.22  +0.59   -3.4    +1.02     -2.00/-0.45  RAPUH
+mom5d>=10% + tembus high20         2,545    +1.19   +4.2    +4.78  +6.46   +6.8    +5.28     +0.53/+9.03  SEPAKAT
+tembus high50                      2,633    +1.09   +4.0    +4.24  +5.74   +6.5    +5.67     -0.21/+8.70  SEPAKAT
+tren naik + tembus high20          2,781    +0.97  +10.8    +4.05  +5.68   +9.5    +4.77     -0.15/+8.25  SEPAKAT
+tembus high20                      4,403    +0.88   +3.4    +3.26  +4.68   +7.0    +4.31     -0.03/+6.55  SEPAKAT
+puncak 52m baru                    1,852    +1.26   +3.0    +2.80  +4.77   +5.1    +4.38     -0.70/+6.30  SEPAKAT
+mom5d>=10%                         9,173    +0.97   +5.5    +1.94  +2.41   +4.7    +1.40     -0.01/+3.89  SEPAKAT
+mom1d>=5%                          7,254    +0.41   +1.3    +1.08  +1.93   +2.2    +1.01     +0.50/+1.67  SEPAKAT
+mom1d>=3%                         13,685    +0.36   +2.1    +0.95  +1.51   +3.5    +0.39     -0.02/+1.92  SEPAKAT
+volume 2x MA20                     4,155    +0.44   +1.2    +0.85  +2.80   +1.4    +4.18     +0.26/+1.43  TIPIS
+RSI pulih >30                      1,111    -0.23   -0.9    +0.43  +1.86   +0.7    +0.25     -0.66/+1.52  TIPIS
+tren naik (SMA20>50)              21,887    +0.46   +5.6    +0.37  +0.82   +3.6    +1.78     -0.94/+1.68  SEPAKAT
+dekat puncak 52m                   9,649    +0.24   +7.5    +0.33  +1.57   +4.1    +1.82     -1.05/+1.71  SEPAKAT
+di atas SMA50                     37,111    +0.18   +5.4    +0.30  +0.62   +3.9    +1.09     +0.05/+0.55  SEPAKAT
+di atas SMA20                     38,444    +0.19   +8.2    +0.28  +0.55   +1.6    +1.10     -0.47/+1.03  TIPIS
+pullback di uptrend               11,975    -0.19   -2.1    -0.06  +1.40   -0.4    -0.11     +0.50/-0.61  RAPUH
+di atas SMA200                    34,025    -0.01   -0.5    -0.09  +0.24   -1.3    +0.54     +0.22/-0.40  RAPUH
+golden cross 50/200                  251    +0.28   +0.3    -0.16  +3.30   -0.2    +3.74     +1.19/-1.49  RAPUH
+RSI<30 (jenuh jual)                3,540    -0.37   -2.6    -0.69  +1.00   -2.3    +1.57     -3.37/+2.00  RAPUH
+turun 5d>=10% di atas SMA200       2,332    -0.38   -0.9    -0.75  +0.64   -1.4    -2.61     +0.80/-2.30  RAPUH
+dasar 52m baru (kontrol)           2,216    -0.63   -2.7    -1.19  +0.59   -2.7    +0.82     -2.01/-0.38  RAPUH

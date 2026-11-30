@@ -994,3 +994,73 @@ mom5d>=10%                           9,352    +1.66  +2.06  +4.8    +1.26   45.8
 Catatan: a/m20 = excess return vs rata-rata lintas-aset pada tanggal yang sama (median = tahan-outlier). net20 sudah dikurangi biaya. hit20 = bagian hari-sinyal dengan excess positif. Angka HARUS sama dengan study.py; "BEDA" berarti ada yang menyimpang.
 -> /home/runner/work/sahambuku/sahambuku/research/markets/reports/backtest_crypto.json
 KECOCOKAN study.py: SEMUA COCOK
+Panel us: 6,314,936 baris · 5797 ticker · 2021-11-29 -> 2026-11-27
+  ... 500/5797 ticker
+  ... 1000/5797 ticker
+  ... 1500/5797 ticker
+  ... 2000/5797 ticker
+  ... 2500/5797 ticker
+  ... 3000/5797 ticker
+  ... 3500/5797 ticker
+  ... 4000/5797 ticker
+  ... 4500/5797 ticker
+  ... 5000/5797 ticker
+  ... 5500/5797 ticker
+Provenans: panel backtest 5797 ticker / 6,314,936 baris vs study 5797 ticker / 6314936 baris
+
+=== BACKTEST SCREENER · US · 5797 ticker · biaya 0.3% · min nilai 1,000,000 USD · horizon 20 hari · pembanding rata-rata lintas-aset
+aturan                                   n      a20    m20   t20    net20   hit20  paruh        vs study
+pullback di uptrend                847,432    +0.64  +0.67 +50.3    +0.37   63.6%  +0.38/+0.89  COCOK
+di atas SMA200                    1,938,572    +0.54  +0.56 +41.0    +0.22   65.2%  +0.27/+0.81  COCOK
+
+Catatan: a/m20 = excess return vs rata-rata lintas-aset pada tanggal yang sama (median = tahan-outlier). net20 sudah dikurangi biaya. hit20 = bagian hari-sinyal dengan excess positif. Angka HARUS sama dengan study.py; "BEDA" berarti ada yang menyimpang.
+-> /home/runner/work/sahambuku/sahambuku/research/markets/reports/backtest_us.json
+KECOCOKAN study.py: SEMUA COCOK
+Panel etf: 2,964,584 baris · 3702 ticker · 2021-11-29 -> 2026-11-27
+  ... 500/3702 ticker
+  ... 1000/3702 ticker
+  ... 1500/3702 ticker
+  ... 2000/3702 ticker
+  ... 2500/3702 ticker
+  ... 3000/3702 ticker
+  ... 3500/3702 ticker
+Provenans: panel backtest 3702 ticker / 2,964,584 baris vs study 3702 ticker / 2964584 baris
+
+=== BACKTEST SCREENER · ETF · 3702 ticker · biaya 0.3% · min nilai 20,000,000 USD · horizon 20 hari · pembanding SPY
+aturan                                   n      a20    m20   t20    net20   hit20  paruh        vs study
+mom1d>=3%                           11,159    -0.97  -0.80  -1.9    +0.47   43.2%  -0.24/-1.71  COCOK
+mom1d>=5%                            3,539    -0.58  -0.49  -1.2    +1.09   42.5%  -1.42/+0.25  COCOK
+mom5d>=10%                           3,553    +0.54  +0.66  +0.9    +1.54   45.8%  -0.91/+1.99  COCOK
+tembus high20                       40,068    -0.40  -0.05  -3.2    +0.44   42.2%  -0.17/-0.63  COCOK
+tembus high50                       29,500    -0.69  -0.41  -5.4    +0.32   41.1%  -0.95/-0.44  COCOK
+di atas SMA20                      214,677    -0.44  -0.18 -11.4    +0.27   41.1%  -0.42/-0.47  COCOK
+di atas SMA50                      221,404    -0.80  -0.39 -16.9    +0.19   39.4%  -1.05/-0.55  COCOK
+di atas SMA200                     248,701    -0.55  -0.09 -21.3    +0.52   36.6%  -0.85/-0.25  COCOK
+tren naik (SMA20>50)               148,669    -0.96  -0.65 -16.4    +0.08   40.0%  -1.26/-0.65  COCOK
+golden cross 50/200                    823    -0.43  +0.09  -1.2    +0.76   47.6%  -1.08/+0.23  COCOK
+RSI<30 (jenuh jual)                  9,445    -0.98  -0.65  -3.8    +2.04   45.0%  +0.32/-2.28  COCOK
+RSI pulih >30                        3,965    -1.03  -0.80  -2.0    +1.42   42.1%  -0.45/-1.61  COCOK
+dekat puncak 52m                   183,216    -0.97  -0.52 -18.9    +0.39   33.6%  -1.49/-0.45  COCOK
+volume 2x MA20                      15,676    -0.21  +0.09  -4.0    +1.15   44.7%  -0.41/-0.01  COCOK
+pullback di uptrend                159,301    -0.72  -0.31 -15.4    +0.39   32.6%  -0.97/-0.46  COCOK
+mom5d>=10% + tembus high20           1,388    -0.24  -0.07  -0.3    +1.87   42.9%  -2.70/+2.21  COCOK
+tren naik + tembus high20           29,773    -0.68  -0.38  -7.7    +0.15   40.9%  -0.86/-0.50  COCOK
+turun 5d>=10% di atas SMA200           846    -0.49  -0.29  -0.4    -0.31   42.2%  -1.93/+0.95  COCOK
+puncak 52m baru                     35,358    -0.85  -0.58 -13.9    +0.38   38.5%  -1.08/-0.62  COCOK
+dasar 52m baru (kontrol)             3,980    -1.99  -1.58  -6.3    +2.82   39.4%  -2.48/-1.51  COCOK
+
+Catatan: a/m20 = excess return vs benchmark pasar SPY (median = tahan-outlier). net20 sudah dikurangi biaya. hit20 = bagian hari-sinyal dengan excess positif. Angka HARUS sama dengan study.py; "BEDA" berarti ada yang menyimpang.
+-> /home/runner/work/sahambuku/sahambuku/research/markets/reports/backtest_etf.json
+KECOCOKAN study.py: SEMUA COCOK
+Panel crypto: 119,351 baris · 89 ticker · 2021-11-30 -> 2026-11-30
+Provenans: panel backtest 89 ticker / 119,351 baris vs study 89 ticker / 119351 baris
+
+=== BACKTEST SCREENER · CRYPTO · 89 ticker · biaya 0.5% · min nilai 1,000,000 USD · horizon 20 hari · pembanding rata-rata lintas-aset
+aturan                                   n      a20    m20   t20    net20   hit20  paruh        vs study
+mom5d>=10% + tembus high20           2,545    +4.78  +6.46  +6.8    +5.28   48.6%  +0.53/+9.03  COCOK
+tembus high20                        4,403    +3.26  +4.68  +7.0    +4.31   51.1%  -0.03/+6.55  COCOK
+mom5d>=10%                           9,173    +1.94  +2.41  +4.7    +1.40   46.1%  -0.01/+3.89  COCOK
+
+Catatan: a/m20 = excess return vs rata-rata lintas-aset pada tanggal yang sama (median = tahan-outlier). net20 sudah dikurangi biaya. hit20 = bagian hari-sinyal dengan excess positif. Angka HARUS sama dengan study.py; "BEDA" berarti ada yang menyimpang.
+-> /home/runner/work/sahambuku/sahambuku/research/markets/reports/backtest_crypto.json
+KECOCOKAN study.py: SEMUA COCOK
