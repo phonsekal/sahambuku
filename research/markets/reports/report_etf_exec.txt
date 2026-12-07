@@ -1,8 +1,8 @@
-Panel etf: 2,964,584 baris · 3702 ticker
-  ... 1000/3702 ticker
-  ... 2000/3702 ticker
-  ... 3000/3702 ticker
-=== VERIFIKASI EKSEKUSI ETF · 3702 ticker · 2,964,584 baris · biaya 0.3% · return dipotong +/-100%
+Panel etf: 2,963,840 baris · 3712 ticker
+  ... 1000/3712 ticker
+  ... 2000/3712 ticker
+  ... 3000/3712 ticker
+=== VERIFIKASI EKSEKUSI ETF · 3712 ticker · 2,963,840 baris · biaya 0.3% · return dipotong +/-100%
 Pertanyaan: apakah alpha study BERTAHAN saat likuiditas, slippage, dan masuk-di-open diperhitungkan?
 aturan                         n    v20 median  >=5jt   net close  net open   open +slip 0,5%
 pullback di uptrend      159,301        65.6jt   100%       +0.39     +0.35             -0.15

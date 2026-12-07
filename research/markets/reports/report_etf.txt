@@ -1,13 +1,13 @@
-Panel etf: 2,964,584 saham-hari · 3702 ticker
-  ... 500/3702 ticker
-  ... 1000/3702 ticker
-  ... 1500/3702 ticker
-  ... 2000/3702 ticker
-  ... 2500/3702 ticker
-  ... 3000/3702 ticker
-  ... 3500/3702 ticker
+Panel etf: 2,963,840 saham-hari · 3712 ticker
+  ... 500/3712 ticker
+  ... 1000/3712 ticker
+  ... 1500/3712 ticker
+  ... 2000/3712 ticker
+  ... 2500/3712 ticker
+  ... 3000/3712 ticker
+  ... 3500/3712 ticker
 
-=== ETF · 3702 ticker · 2,964,584 baris · 2021-11-29 -> 2026-11-27 · biaya 0.3% · return dipotong di +/-100% · min nilai 20,000,000 USD/hari · pembanding SPY (pasar)
+=== ETF · 3712 ticker · 2,963,840 baris · 2021-11-29 -> 2026-12-04 · biaya 0.3% · return dipotong di +/-100% · min nilai 20,000,000 USD/hari · pembanding SPY (pasar)
 aturan                                 n       a5     t5      a20    m20    t20    net20         paruh20  putusan
 mom5d>=10%                         3,553    +0.01   +0.1    +0.54  +0.66   +0.9    +1.54     -0.91/+1.99  TIPIS
 volume 2x MA20                    15,676    +0.02   +0.6    -0.21  +0.09   -4.0    +1.15     -0.41/-0.01  RAPUH
