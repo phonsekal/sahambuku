@@ -1,4 +1,4 @@
-[us] 5861 ticker · period=5y · chunk=250
+[us] 5858 ticker · period=5y · chunk=250
   [0] checkpoint ada — dilewati
   [1] checkpoint ada — dilewati
   [2] checkpoint ada — dilewati
@@ -23,8 +23,8 @@
   [21] checkpoint ada — dilewati
   [22] checkpoint ada — dilewati
   [23] checkpoint ada — dilewati
-  SWEEP: 83 ticker belum dapat — paling banyak 900 dicoba ulang pelan-pelan (sisanya tunggu run berikutnya)
+  SWEEP: 73 ticker belum dapat — paling banyak 900 dicoba ulang pelan-pelan (sisanya tunggu run berikutnya)
   SWEEP selesai — total dapat 5819 ticker
-[us] 19 ticker dari cache lama di luar universe saat ini — dibuang (universe berubah).
-[us] panel: 6,307,676 saham-hari · 5800 ticker · 2021-11-29 -> 2026-12-04
+[us] 34 ticker dari cache lama di luar universe saat ini — dibuang (universe berubah).
+[us] panel: 6,295,072 saham-hari · 5785 ticker · 2021-11-29 -> 2026-12-04
 [us] tersimpan: /home/runner/work/sahambuku/sahambuku/research/markets/../.cache/markets/us_panel.pkl

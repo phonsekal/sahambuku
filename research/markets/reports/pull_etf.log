@@ -1,4 +1,4 @@
-[etf] 3930 ticker · period=5y · chunk=250
+[etf] 3941 ticker · period=5y · chunk=250
   [0] checkpoint ada — dilewati
   [1] checkpoint ada — dilewati
   [2] checkpoint ada — dilewati
@@ -15,8 +15,8 @@
   [13] checkpoint ada — dilewati
   [14] checkpoint ada — dilewati
   [15] checkpoint ada — dilewati
-  SWEEP: 231 ticker belum dapat — paling banyak 900 dicoba ulang pelan-pelan (sisanya tunggu run berikutnya)
-  SWEEP selesai — total dapat 3715 ticker
-[etf] 3 ticker dari cache lama di luar universe saat ini — dibuang (universe berubah).
-[etf] panel: 2,963,840 saham-hari · 3712 ticker · 2021-11-29 -> 2026-12-04
+  SWEEP: 242 ticker belum dapat — paling banyak 900 dicoba ulang pelan-pelan (sisanya tunggu run berikutnya)
+  SWEEP selesai — total dapat 3732 ticker
+[etf] 16 ticker dari cache lama di luar universe saat ini — dibuang (universe berubah).
+[etf] panel: 2,961,559 saham-hari · 3716 ticker · 2021-11-29 -> 2026-12-11
 [etf] tersimpan: /home/runner/work/sahambuku/sahambuku/research/markets/../.cache/markets/etf_panel.pkl

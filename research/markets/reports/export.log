@@ -176,3 +176,14 @@
 [us] 5800 ticker · 20 aturan diukur · 2 lolos bar · 3 dipasang · cakupan 5800/5861 ticker
 [etf] 3712 ticker · 20 aturan diukur · 0 lolos bar · 0 dipasang · cakupan 3712/3930 ticker
 -> /home/runner/work/sahambuku/sahambuku/api/market_study.json (30.7 KB)
+[crypto] 18,787 baris · 86 dari 100 ticker · 2026-11-30 · 1.75 MB -> /home/runner/work/sahambuku/sahambuku/api/market_crypto.csv
+[us] keadaan turunan: 5785 emiten · 2026-12-04 · 666 KB -> /home/runner/work/sahambuku/sahambuku/api/market_us_state.csv
+[etf] keadaan turunan: 3716 emiten · 2026-12-11 · 428 KB -> /home/runner/work/sahambuku/sahambuku/api/market_etf_state.csv
+[crypto] 86 ticker · 20 aturan diukur · 3 lolos bar · 3 dipasang · cakupan 86/100 ticker
+[us] 5785 ticker · 20 aturan diukur · 2 lolos bar · 3 dipasang · cakupan 5785/5858 ticker
+[etf] 3716 ticker · 20 aturan diukur · 0 lolos bar · 0 dipasang · cakupan 3716/3941 ticker
+-> /home/runner/work/sahambuku/sahambuku/api/market_study.json (30.7 KB)
+[crypto] 86 ticker · 20 aturan diukur · 3 lolos bar · 3 dipasang · cakupan 86/100 ticker
+[us] 5785 ticker · 20 aturan diukur · 2 lolos bar · 3 dipasang · cakupan 5785/5858 ticker
+[etf] 3716 ticker · 20 aturan diukur · 0 lolos bar · 0 dipasang · cakupan 3716/3941 ticker
+-> /home/runner/work/sahambuku/sahambuku/api/market_study.json (30.7 KB)
